@@ -5,7 +5,7 @@ python3 -m venv .venv
 
 #activar ambiente virtual
 vector_ret 
-
+cd .venv/Scripts 
 #instalar librerias desde archivo requirements 
 pip3 install -r requirements.txt 
 
